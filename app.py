@@ -90,7 +90,7 @@ app = Flask(__name__)
 resolver = CnbceResolver(cache_ttl=CACHE_TTL_SECONDS)
 
 
-@app.route("/stream")
+@app.route("/stream.m3u8")
 def stream():
     force = request.args.get("refresh") in ("1", "true", "yes")
     try:
